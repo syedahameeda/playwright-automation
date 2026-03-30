@@ -1,0 +1,10 @@
+ {
+    "url" : "https://ecommerce-playground.lambdatest.io/index.php?route=account/register",
+    "firstname" : "shahrukh",
+    "lastname" : "khan",
+    "email" : "skhan@gmail.com",
+    "mobno" : "8888888888",
+    "pwd": "Password123",
+    "cpwd" : "Passwsord123"
+
+}

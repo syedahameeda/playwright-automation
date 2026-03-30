@@ -1,0 +1,24 @@
+[
+    {
+    "url" : "https://ecommerce-playground.lambdatest.io/index.php?route=account/register",
+    "firstname" : "syeda",
+    "lastname" : "Hameeda",
+    "email" : "syedabi@emmes.com",
+    "mobno" : "0987654321",
+    "pwd": "Password123",
+    "cpwd" : "Password123"
+
+}
+,
+
+{
+    "url" : "https://ecommerce-playground.lambdatest.io/index.php?route=account/register",
+    "firstname" : "adeys",
+    "lastname" : "adeemah",
+    "email" : "bisyeda@emmes.com",
+    "mobno" : "999999999",
+    "pwd": "word123",
+    "cpwd" : "word123"
+
+}
+]
