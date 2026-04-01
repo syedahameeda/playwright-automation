@@ -1,10 +1,10 @@
 
 import { test , expect} from "@playwright/test";
 import Registerpage from "../pageobject/registerpage";
-import registerdata5 from "../testdata/registerdata5.json";
+import demodata5 from "../testdata/demodata5.json";
 
 
-registerdata5.forEach((data) => {
+demodata5.forEach((data) => {
   const { url, firstname, lastname, email, mobno, pwd, cpwd } = data;
 
   test(`registertest - ${firstname}`, async ({ page }) => {

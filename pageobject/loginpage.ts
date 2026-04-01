@@ -3,13 +3,13 @@ export default class Loginpage{
 
     constructor(public page:Page){
     }
-    async navigate(url:string){
+    async navigate(url:any){
         await this.page.goto(url);
     }
-    async username(username:string){
+    async username(username:any){
         await this.page.getByRole('textbox', { name: 'E-Mail Address' }).fill(username);
     }
-        async password(password:string){
+        async password(password:any){
 await this.page.getByRole('textbox', { name: 'Password' }).fill(password);
         }
         async submitbtn(){

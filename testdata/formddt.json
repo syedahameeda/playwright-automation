@@ -1,0 +1,24 @@
+[
+    {
+        "firstName" : "Virat",
+        "lastName" : "Kohli",
+        "email" : "kohli@gmail.com",
+        "gender" : "Male",
+        "mobile" : "1234567890"
+    },
+    {
+        "firstName" : "Ritika",
+        "lastName" : "Sharma",
+        "email" : "ritika@gmail.com",
+        "gender" : "Female",
+        "mobile" : "2040608010"
+    },
+    {
+        "firstName" : "Ritesh",
+        "lastName" : "Sinha",
+        "email" : "ritesh@gmail.com",
+        "gender" : "Other",
+        "mobile" : "4507186377"
+    }
+]
+ 
